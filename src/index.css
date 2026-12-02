@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Outfit";
+  src: url("/fonts/outfit.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/plus_jakarta_sans.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-quick-green: #5D9923;
+  --color-quick-green-dark: #437416;
+  --color-quick-green-light: #72B035;
+  --color-quick-green-container: #EEF7E5;
+  --color-quick-amber: #FACC15;
+  --color-quick-amber-container: #FEF3C7;
+  --color-quick-coral: #E05353;
+  --color-quick-charcoal: #474D50;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  background-color: #F4F6F8;
+  color: #1F2937;
+}
+
+h1, h2, h3, .font-display {
+  font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
